@@ -13,7 +13,10 @@ Docker media stack for Ugreen NAS. Edit NAS files (like `pihole/dnsmasq.d/02-loc
 
 ## Upstream Fork
 
-This repo is a **private fork** of a public upstream template. Custom changes (gluetun credentials, dashboard, Traefik routes, etc.) live on `main` here and must never be pushed to the upstream.
+This repo is a **private fork** of the public upstream template at
+[github.com/Pharkie/ultimate-arr-stack](https://github.com/Pharkie/ultimate-arr-stack), configured
+locally as the `upstream` remote. Custom changes (gluetun credentials, dashboard, Traefik routes,
+etc.) live on `main` here and must never be pushed to the upstream.
 
 To pull upstream improvements without losing customizations:
 
